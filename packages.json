@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T01:01:14.086Z",
+  "builtAt": "2026-11-29T02:01:13.073Z",
   "name": "Tripwire",
   "rebalance": "daily, back to these weights",
   "note": "A basket is weights, not a promise. dayPct is the weighted mean of each leg's own last-day change; past4w.pct is the weighted mean of each leg's return over the last 28 calendar days of cached daily closes; level is an index that starts at 100 at the first hourly snapshot and compounds from recorded per-leg values. No backtest: the history here was written by our own builds, one point per hour.",
@@ -373,6 +373,7 @@
         97.3383,
         97.3383,
         97.3383,
+        97.3383,
         97.3383
       ],
       "alert": {
@@ -388,7 +389,7 @@
           "level": 97.3383,
           "threshold": 2.5,
           "windowH": 24,
-          "baseAt": "2026-11-28T01:01:09.645Z"
+          "baseAt": "2026-11-28T02:01:09.892Z"
         }
       },
       "past4w": {
@@ -869,6 +870,7 @@
         97.1638,
         97.1638,
         97.1638,
+        97.1638,
         97.1638
       ],
       "alert": {
@@ -884,7 +886,7 @@
           "level": 97.1638,
           "threshold": 3,
           "windowH": 24,
-          "baseAt": "2026-11-28T01:01:09.651Z"
+          "baseAt": "2026-11-28T02:01:09.897Z"
         }
       },
       "past4w": {
@@ -1028,10 +1030,10 @@
       "invalidates": "A liquidity event where crypto, high-beta equity and crude fall on the same day — the 60-point crypto leg and the 30-point equity leg collapse into one position at the worst possible moment.",
       "cadence": "Checked hourly. A ±6% basket move in 24h is written to the hash chain; because the legs are correlated, the alert fires early in a risk-off move rather than after it.",
       "weightsTotal": 100,
-      "dayPct": -0.14,
+      "dayPct": -0.43,
       "coveragePct": 100,
-      "level": 85.2765,
-      "sincePct": -14.72,
+      "level": 85.3082,
+      "sincePct": -14.69,
       "since": "2026-11-06T02:52:23.227Z",
       "series": [
         100,
@@ -1381,7 +1383,8 @@
         85.3255,
         85.4546,
         85.4236,
-        85.2765
+        85.2765,
+        85.3082
       ],
       "alert": {
         "move": 6,
@@ -1391,12 +1394,12 @@
           "name": "Momentum",
           "kind": "package-move",
           "fired": false,
-          "pct": -0.78,
-          "base": 85.9458,
-          "level": 85.2765,
+          "pct": -1.03,
+          "base": 86.1943,
+          "level": 85.3082,
           "threshold": 6,
           "windowH": 24,
-          "baseAt": "2026-11-28T01:01:09.656Z"
+          "baseAt": "2026-11-28T02:01:09.902Z"
         }
       },
       "past4w": {
@@ -1447,9 +1450,9 @@
           "label": "Bitcoin",
           "w": 30,
           "unit": "A$",
-          "value": 88927,
-          "changePct": -1.07,
-          "contribPp": -0.321,
+          "value": 88947,
+          "changePct": -1.57,
+          "contribPp": -0.471,
           "past4wPct": -15.89,
           "past4w": {
             "from": "2026-10-17",
@@ -1463,9 +1466,9 @@
           "label": "Ethereum",
           "w": 20,
           "unit": "A$",
-          "value": 2465.64,
-          "changePct": -1.13,
-          "contribPp": -0.226,
+          "value": 2465.77,
+          "changePct": -1.64,
+          "contribPp": -0.328,
           "past4wPct": -19.22,
           "past4w": {
             "from": "2026-10-17",
@@ -1495,9 +1498,9 @@
           "label": "Solana",
           "w": 10,
           "unit": "A$",
-          "value": 105.47,
-          "changePct": -2,
-          "contribPp": -0.2,
+          "value": 105.78,
+          "changePct": -2.38,
+          "contribPp": -0.238,
           "past4wPct": -25.18,
           "past4w": {
             "from": "2026-10-17",

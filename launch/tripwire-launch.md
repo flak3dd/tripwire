@@ -10,11 +10,11 @@ Live deterministic price, FX, equity & basket alert engine with SHA-256 hash-cha
 
 | Watcher | Live Reading | Rule | State |
 |---|---|---|---|
-| Bitcoin below A$100k | 88133 | 100000 | TRIPPED |
-| Ethereum below A$3k | 2464.84 | 3000 | TRIPPED |
-| Solana below A$120 | 107.01 | 120 | TRIPPED |
+| Bitcoin below A$100k | 89070 | 100000 | TRIPPED |
+| Ethereum below A$3k | 2487.22 | 3000 | TRIPPED |
+| Solana below A$120 | 107.92 | 120 | TRIPPED |
 | AUD above 0.72 USD | 0.66108 | 0.72 | ARMED |
-| Gold above 4200 USD/oz | 3653.7 | 4200 | ARMED |
+| Gold above 4200 USD/oz | 3652.6 | 4200 | ARMED |
 | ASX 200 below 8500 pts | 8929 | 8500 | ARMED |
 | CommBank below 160 A$ | 170.2 | 160 | ARMED |
-| Bitcoin moves 5% in 24h | 88133 | ±5% | ARMED |
+| Bitcoin moves 5% in 24h | 89070 | ±5% | ARMED |

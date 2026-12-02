@@ -1,16 +1,16 @@
 {
-  "builtAt": "2026-12-02T12:01:42.917Z",
+  "builtAt": "2026-12-02T13:01:17.369Z",
   "engine": "signals",
   "tier": "public-summary",
   "fullEndpoint": "https://tripwire-alert.trade/api/signals/full",
   "subscribeUrl": "https://tripwire-alert.trade/signals/",
-  "sourceArtifact": "workspace/signals/artifacts/rules-2026-12-02T11-05-25-815Z.json",
-  "sourceSha256": "31caad37de882b70",
+  "sourceArtifact": "workspace/signals/artifacts/rules-2026-12-02T12-05-25-474Z.json",
+  "sourceSha256": "3a3210501309dc3f",
   "scores": [
     {
       "asset": "aapl",
-      "at": "2026-12-02T11:05:25.815Z",
-      "s_hat": 0.0789,
+      "at": "2026-12-02T12:05:25.474Z",
+      "s_hat": 0.0814,
       "n_fresh": {
         "inst": 9,
         "retail": 2,
@@ -24,11 +24,11 @@
     },
     {
       "asset": "ada",
-      "at": "2026-12-02T11:05:25.815Z",
-      "s_hat": 0.075,
+      "at": "2026-12-02T12:05:25.474Z",
+      "s_hat": 0.0742,
       "n_fresh": {
         "inst": 2,
-        "retail": 4,
+        "retail": 7,
         "syndicated": 4,
         "vendor": 70
       },
@@ -38,23 +38,23 @@
     },
     {
       "asset": "btc",
-      "at": "2026-12-02T11:05:25.815Z",
-      "s_hat": -0.0859,
+      "at": "2026-12-02T12:05:25.474Z",
+      "s_hat": -0.0729,
       "n_fresh": {
-        "inst": 106,
-        "retail": 92,
-        "syndicated": 79,
+        "inst": 109,
+        "retail": 137,
+        "syndicated": 93,
         "vendor": 72
       },
       "thin": []
     },
     {
       "asset": "doge",
-      "at": "2026-12-02T11:05:25.815Z",
-      "s_hat": null,
+      "at": "2026-12-02T12:05:25.474Z",
+      "s_hat": 0.0569,
       "n_fresh": {
         "inst": 1,
-        "retail": 1,
+        "retail": 2,
         "syndicated": 3,
         "vendor": 68
       },
@@ -65,20 +65,20 @@
     },
     {
       "asset": "eth",
-      "at": "2026-12-02T11:05:25.815Z",
-      "s_hat": 0.1988,
+      "at": "2026-12-02T12:05:25.474Z",
+      "s_hat": 0.2672,
       "n_fresh": {
         "inst": 13,
-        "retail": 22,
-        "syndicated": 9,
+        "retail": 29,
+        "syndicated": 11,
         "vendor": 72
       },
       "thin": []
     },
     {
       "asset": "msft",
-      "at": "2026-12-02T11:05:25.815Z",
-      "s_hat": 0.0458,
+      "at": "2026-12-02T12:05:25.474Z",
+      "s_hat": 0.0489,
       "n_fresh": {
         "inst": 13,
         "retail": 1,
@@ -92,11 +92,11 @@
     },
     {
       "asset": "nvda",
-      "at": "2026-12-02T11:05:25.815Z",
-      "s_hat": 0.1077,
+      "at": "2026-12-02T12:05:25.474Z",
+      "s_hat": 0.119,
       "n_fresh": {
         "inst": 53,
-        "retail": 8,
+        "retail": 10,
         "syndicated": 24,
         "vendor": 0
       },
@@ -106,24 +106,24 @@
     },
     {
       "asset": "sol",
-      "at": "2026-12-02T11:05:25.815Z",
-      "s_hat": 0.2086,
+      "at": "2026-12-02T12:05:25.474Z",
+      "s_hat": 0.1769,
       "n_fresh": {
         "inst": 5,
-        "retail": 10,
-        "syndicated": 8,
-        "vendor": 70
+        "retail": 14,
+        "syndicated": 10,
+        "vendor": 71
       },
       "thin": []
     },
     {
       "asset": "tsla",
-      "at": "2026-12-02T11:05:25.815Z",
-      "s_hat": 0.2513,
+      "at": "2026-12-02T12:05:25.474Z",
+      "s_hat": 0.2288,
       "n_fresh": {
-        "inst": 26,
+        "inst": 27,
         "retail": 2,
-        "syndicated": 6,
+        "syndicated": 8,
         "vendor": 0
       },
       "thin": [
@@ -133,12 +133,12 @@
     },
     {
       "asset": "xrp",
-      "at": "2026-12-02T11:05:25.815Z",
-      "s_hat": -0.1189,
+      "at": "2026-12-02T12:05:25.474Z",
+      "s_hat": 0.0141,
       "n_fresh": {
         "inst": 12,
-        "retail": 14,
-        "syndicated": 17,
+        "retail": 18,
+        "syndicated": 20,
         "vendor": 68
       },
       "thin": []
@@ -146,7 +146,7 @@
   ],
   "rulesSummary": {
     "evaluated": 40,
-    "fired": 16,
+    "fired": 17,
     "note": "Per-asset S_inst vs S_retail split, R1–R4 rule triggers, and headline drivers require Package, Gear, or Signals Pro (/api/signals/full)."
   }
 }

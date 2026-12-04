@@ -6,15 +6,15 @@ Live deterministic price, FX, equity & basket alert engine with SHA-256 hash-cha
 - **Self-Serve Trial & Checkout**: https://tripwire-alert.trade/subscribe
 - **Digital Telemetry Store**: https://tripwire-alert.trade/store/
 - **Latest Digest**: https://tripwire-alert.trade/newsletter/latest/
-- **Chain Head**: `7280eda79f0563731f4d54eb` (50 verified crossings)
+- **Chain Head**: `8dc4ff656ac0e2abe1772518` (51 verified crossings)
 
 | Watcher | Live Reading | Rule | State |
 |---|---|---|---|
-| Bitcoin below A$100k | 74031 | 100000 | TRIPPED |
-| Ethereum below A$3k | 2332.76 | 3000 | TRIPPED |
-| Solana below A$120 | 94.56 | 120 | TRIPPED |
+| Bitcoin below A$100k | 72933 | 100000 | TRIPPED |
+| Ethereum below A$3k | 2280.06 | 3000 | TRIPPED |
+| Solana below A$120 | 92.14 | 120 | TRIPPED |
 | AUD above 0.72 USD | 0.65684 | 0.72 | ARMED |
-| Gold above 4200 USD/oz | 3811.4 | 4200 | ARMED |
+| Gold above 4200 USD/oz | 3817.7 | 4200 | ARMED |
 | ASX 200 below 8500 pts | 9161.9 | 8500 | ARMED |
 | CommBank below 160 A$ | 176.74 | 160 | ARMED |
-| Bitcoin moves 5% in 24h | 74031 | ±5% | TRIPPED |
+| Bitcoin moves 5% in 24h | 72933 | ±5% | TRIPPED |

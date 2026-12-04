@@ -1,4 +1,4 @@
-# Tripwire Launch Bulletin — 2026-12-03
+# Tripwire Launch Bulletin — 2026-12-04
 
 Live deterministic price, FX, equity & basket alert engine with SHA-256 hash-chained alerts and self-serve token onboarding.
 
@@ -10,11 +10,11 @@ Live deterministic price, FX, equity & basket alert engine with SHA-256 hash-cha
 
 | Watcher | Live Reading | Rule | State |
 |---|---|---|---|
-| Bitcoin below A$100k | 81012 | 100000 | TRIPPED |
-| Ethereum below A$3k | 2463.58 | 3000 | TRIPPED |
-| Solana below A$120 | 105.33 | 120 | TRIPPED |
+| Bitcoin below A$100k | 80006 | 100000 | TRIPPED |
+| Ethereum below A$3k | 2438.08 | 3000 | TRIPPED |
+| Solana below A$120 | 103.94 | 120 | TRIPPED |
 | AUD above 0.72 USD | 0.66168 | 0.72 | ARMED |
-| Gold above 4200 USD/oz | 3758.8 | 4200 | ARMED |
-| ASX 200 below 8500 pts | 9121.6 | 8500 | ARMED |
-| CommBank below 160 A$ | 174.92 | 160 | ARMED |
-| Bitcoin moves 5% in 24h | 81012 | ±5% | TRIPPED |
+| Gold above 4200 USD/oz | 3757.6 | 4200 | ARMED |
+| ASX 200 below 8500 pts | 9136.8 | 8500 | ARMED |
+| CommBank below 160 A$ | 174.18 | 160 | ARMED |
+| Bitcoin moves 5% in 24h | 80006 | ±5% | TRIPPED |

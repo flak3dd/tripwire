@@ -1,20 +1,20 @@
 {
-  "builtAt": "2026-12-04T11:01:19.469Z",
+  "builtAt": "2026-12-04T12:01:15.336Z",
   "engine": "signals",
   "tier": "public-summary",
   "fullEndpoint": "https://tripwire-alert.trade/api/signals/full",
   "subscribeUrl": "https://tripwire-alert.trade/signals/",
-  "sourceArtifact": "workspace/signals/artifacts/rules-2026-12-04T10-05-25-516Z.json",
-  "sourceSha256": "77662e251584c21f",
+  "sourceArtifact": "workspace/signals/artifacts/rules-2026-12-04T11-05-25-664Z.json",
+  "sourceSha256": "bec58278967888aa",
   "scores": [
     {
       "asset": "aapl",
-      "at": "2026-12-04T10:05:25.516Z",
-      "s_hat": 0.0826,
+      "at": "2026-12-04T11:05:25.664Z",
+      "s_hat": 0.0827,
       "n_fresh": {
         "inst": 12,
         "retail": 0,
-        "syndicated": 4,
+        "syndicated": 6,
         "vendor": 0
       },
       "thin": [
@@ -24,11 +24,11 @@
     },
     {
       "asset": "ada",
-      "at": "2026-12-04T10:05:25.516Z",
-      "s_hat": 0.0921,
+      "at": "2026-12-04T11:05:25.664Z",
+      "s_hat": 0.086,
       "n_fresh": {
         "inst": 0,
-        "retail": 4,
+        "retail": 5,
         "syndicated": 0,
         "vendor": 80
       },
@@ -38,24 +38,24 @@
     },
     {
       "asset": "btc",
-      "at": "2026-12-04T10:05:25.516Z",
-      "s_hat": -0.1769,
+      "at": "2026-12-04T11:05:25.664Z",
+      "s_hat": -0.1817,
       "n_fresh": {
-        "inst": 150,
-        "retail": 232,
-        "syndicated": 87,
+        "inst": 151,
+        "retail": 183,
+        "syndicated": 93,
         "vendor": 82
       },
       "thin": []
     },
     {
       "asset": "doge",
-      "at": "2026-12-04T10:05:25.516Z",
+      "at": "2026-12-04T11:05:25.664Z",
       "s_hat": null,
       "n_fresh": {
         "inst": 0,
         "retail": 1,
-        "syndicated": 4,
+        "syndicated": 3,
         "vendor": 78
       },
       "thin": [
@@ -65,24 +65,24 @@
     },
     {
       "asset": "eth",
-      "at": "2026-12-04T10:05:25.516Z",
-      "s_hat": -0.0527,
+      "at": "2026-12-04T11:05:25.664Z",
+      "s_hat": -0.0354,
       "n_fresh": {
         "inst": 17,
-        "retail": 43,
-        "syndicated": 4,
-        "vendor": 81
+        "retail": 36,
+        "syndicated": 2,
+        "vendor": 82
       },
       "thin": []
     },
     {
       "asset": "msft",
-      "at": "2026-12-04T10:05:25.516Z",
-      "s_hat": 0.1237,
+      "at": "2026-12-04T11:05:25.664Z",
+      "s_hat": 0.1186,
       "n_fresh": {
         "inst": 20,
         "retail": 2,
-        "syndicated": 2,
+        "syndicated": 4,
         "vendor": 0
       },
       "thin": [
@@ -92,12 +92,12 @@
     },
     {
       "asset": "nvda",
-      "at": "2026-12-04T10:05:25.516Z",
-      "s_hat": -0.0222,
+      "at": "2026-12-04T11:05:25.664Z",
+      "s_hat": -0.084,
       "n_fresh": {
         "inst": 52,
-        "retail": 20,
-        "syndicated": 37,
+        "retail": 14,
+        "syndicated": 33,
         "vendor": 0
       },
       "thin": [
@@ -106,8 +106,8 @@
     },
     {
       "asset": "sol",
-      "at": "2026-12-04T10:05:25.516Z",
-      "s_hat": -0.0599,
+      "at": "2026-12-04T11:05:25.664Z",
+      "s_hat": 0.0022,
       "n_fresh": {
         "inst": 7,
         "retail": 10,
@@ -118,12 +118,12 @@
     },
     {
       "asset": "tsla",
-      "at": "2026-12-04T10:05:25.516Z",
-      "s_hat": -0.1391,
+      "at": "2026-12-04T11:05:25.664Z",
+      "s_hat": -0.0772,
       "n_fresh": {
-        "inst": 35,
-        "retail": 10,
-        "syndicated": 7,
+        "inst": 37,
+        "retail": 11,
+        "syndicated": 6,
         "vendor": 0
       },
       "thin": [
@@ -132,12 +132,12 @@
     },
     {
       "asset": "xrp",
-      "at": "2026-12-04T10:05:25.516Z",
-      "s_hat": -0.1806,
+      "at": "2026-12-04T11:05:25.664Z",
+      "s_hat": -0.1741,
       "n_fresh": {
         "inst": 7,
-        "retail": 12,
-        "syndicated": 22,
+        "retail": 8,
+        "syndicated": 21,
         "vendor": 78
       },
       "thin": []
@@ -145,7 +145,7 @@
   ],
   "rulesSummary": {
     "evaluated": 40,
-    "fired": 12,
+    "fired": 13,
     "note": "Per-asset S_inst vs S_retail split, R1–R4 rule triggers, and headline drivers require Package, Gear, or Signals Pro (/api/signals/full)."
   }
 }

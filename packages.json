@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-05T04:01:21.705Z",
+  "builtAt": "2026-12-05T05:01:13.965Z",
   "name": "Tripwire",
   "rebalance": "daily, back to these weights",
   "note": "A basket is weights, not a promise. dayPct is the weighted mean of each leg's own last-day change; past4w.pct is the weighted mean of each leg's return over the last 28 calendar days of cached daily closes; level is an index that starts at 100 at the first hourly snapshot and compounds from recorded per-leg values. No backtest: the history here was written by our own builds, one point per hour.",
@@ -510,6 +510,7 @@
         101.5163,
         101.5163,
         101.5163,
+        101.5163,
         101.5163
       ],
       "alert": {
@@ -520,12 +521,12 @@
           "name": "ASX Steady",
           "kind": "package-move",
           "fired": false,
-          "pct": 0.16,
-          "base": 101.3499,
+          "pct": 0.26,
+          "base": 101.2559,
           "level": 101.5163,
           "threshold": 2.5,
           "windowH": 24,
-          "baseAt": "2026-12-04T04:01:10.717Z"
+          "baseAt": "2026-12-04T05:01:11.158Z"
         }
       },
       "past4w": {
@@ -1143,6 +1144,7 @@
         96.1846,
         96.1846,
         96.1846,
+        96.1846,
         96.1846
       ],
       "alert": {
@@ -1153,12 +1155,12 @@
           "name": "Global Core",
           "kind": "package-move",
           "fired": false,
-          "pct": -0.93,
-          "base": 97.0916,
+          "pct": -0.89,
+          "base": 97.0466,
           "level": 96.1846,
           "threshold": 3,
           "windowH": 24,
-          "baseAt": "2026-12-04T04:01:10.722Z"
+          "baseAt": "2026-12-04T05:01:11.163Z"
         }
       },
       "past4w": {
@@ -1302,10 +1304,10 @@
       "invalidates": "A liquidity event where crypto, high-beta equity and crude fall on the same day — the 60-point crypto leg and the 30-point equity leg collapse into one position at the worst possible moment.",
       "cadence": "Checked hourly. A ±6% basket move in 24h is written to the hash chain; because the legs are correlated, the alert fires early in a risk-off move rather than after it.",
       "weightsTotal": 100,
-      "dayPct": -10.67,
+      "dayPct": -9.76,
       "coveragePct": 100,
-      "level": 73.5464,
-      "sincePct": -26.45,
+      "level": 73.9854,
+      "sincePct": -26.01,
       "since": "2026-11-06T02:52:23.227Z",
       "series": [
         100,
@@ -1792,7 +1794,8 @@
         73.5787,
         72.7419,
         73.4415,
-        73.5464
+        73.5464,
+        73.9854
       ],
       "alert": {
         "move": 6,
@@ -1802,12 +1805,12 @@
           "name": "Momentum",
           "kind": "package-move",
           "fired": true,
-          "pct": -10.66,
-          "base": 82.3196,
-          "level": 73.5464,
+          "pct": -9.64,
+          "base": 81.8764,
+          "level": 73.9854,
           "threshold": 6,
           "windowH": 24,
-          "baseAt": "2026-12-04T04:01:10.729Z"
+          "baseAt": "2026-12-04T05:01:11.169Z"
         }
       },
       "past4w": {
@@ -1858,9 +1861,9 @@
           "label": "Bitcoin",
           "w": 30,
           "unit": "A$",
-          "value": 66974,
-          "changePct": -14.9,
-          "contribPp": -4.47,
+          "value": 67613,
+          "changePct": -13.52,
+          "contribPp": -4.056,
           "past4wPct": -15.89,
           "past4w": {
             "from": "2026-10-17",
@@ -1874,9 +1877,9 @@
           "label": "Ethereum",
           "w": 20,
           "unit": "A$",
-          "value": 2108.39,
-          "changePct": -12.23,
-          "contribPp": -2.446,
+          "value": 2126.94,
+          "changePct": -10.72,
+          "contribPp": -2.144,
           "past4wPct": -19.22,
           "past4w": {
             "from": "2026-10-17",
@@ -1906,9 +1909,9 @@
           "label": "Solana",
           "w": 10,
           "unit": "A$",
-          "value": 85.37,
-          "changePct": -17.11,
-          "contribPp": -1.711,
+          "value": 86.52,
+          "changePct": -15.16,
+          "contribPp": -1.516,
           "past4wPct": -25.18,
           "past4w": {
             "from": "2026-10-17",

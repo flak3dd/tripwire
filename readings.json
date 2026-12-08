@@ -1,46 +1,46 @@
 {
-  "builtAt": "2026-12-08T22:01:13.190Z",
+  "builtAt": "2026-12-08T23:01:11.357Z",
   "watchers": [
     {
       "id": "btc-aud-floor",
       "label": "Bitcoin below A$100k",
       "kind": "price",
-      "value": 72077,
+      "value": 72264,
       "threshold": 100000,
       "op": "lt",
       "fired": true,
-      "distancePct": 38.74,
+      "distancePct": 38.38,
       "sourceStatus": 200,
       "cached": true,
-      "fetchedAt": 1796767264354,
+      "fetchedAt": 1796770864356,
       "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=aud"
     },
     {
       "id": "eth-aud-floor",
       "label": "Ethereum below A$3k",
       "kind": "price",
-      "value": 2177.62,
+      "value": 2180.62,
       "threshold": 3000,
       "op": "lt",
       "fired": true,
-      "distancePct": 37.77,
+      "distancePct": 37.58,
       "sourceStatus": 200,
       "cached": true,
-      "fetchedAt": 1796767264620,
+      "fetchedAt": 1796770864382,
       "url": "https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=aud"
     },
     {
       "id": "sol-aud-floor",
       "label": "Solana below A$120",
       "kind": "price",
-      "value": 91.02,
+      "value": 91.2,
       "threshold": 120,
       "op": "lt",
       "fired": true,
-      "distancePct": 31.84,
+      "distancePct": 31.58,
       "sourceStatus": 200,
       "cached": true,
-      "fetchedAt": 1796767264637,
+      "fetchedAt": 1796770864405,
       "url": "https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=aud"
     },
     {
@@ -54,21 +54,21 @@
       "distancePct": 9.45,
       "sourceStatus": 200,
       "cached": true,
-      "fetchedAt": 1796767264709,
+      "fetchedAt": 1796770864508,
       "url": "https://api.frankfurter.dev/v1/latest?from=AUD&to=USD"
     },
     {
       "id": "gold-gt-4200",
       "label": "Gold above 4200 USD/oz",
       "kind": "price",
-      "value": 3781.7,
+      "value": 3783.6,
       "threshold": 4200,
       "op": "gt",
       "fired": false,
-      "distancePct": 11.06,
+      "distancePct": 11.01,
       "sourceStatus": 200,
       "cached": true,
-      "fetchedAt": 1796767264895,
+      "fetchedAt": 1796770864690,
       "url": "https://api.coinbase.com/v2/prices/XAU-USD/spot"
     },
     {
@@ -82,7 +82,7 @@
       "distancePct": 6.96,
       "sourceStatus": 200,
       "cached": true,
-      "fetchedAt": 1796767265070,
+      "fetchedAt": 1796770864861,
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EAXJO?range=1d&interval=1d"
     },
     {
@@ -96,24 +96,24 @@
       "distancePct": 8.27,
       "sourceStatus": 200,
       "cached": true,
-      "fetchedAt": 1796767265230,
+      "fetchedAt": 1796770865016,
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/CBA.AX?range=1d&interval=1d"
     },
     {
       "id": "btc-move-5",
       "label": "Bitcoin moves 5% in 24h",
       "kind": "move",
-      "value": 72077,
+      "value": 72264,
       "threshold": 5,
       "op": "move",
       "windowH": 24,
-      "pct": -0.54,
-      "base": 72469,
+      "pct": -0.24,
+      "base": 72439,
       "fired": false,
-      "distancePct": 0.54,
+      "distancePct": 0.24,
       "sourceStatus": 200,
       "cached": true,
-      "fetchedAt": 1796767264354,
+      "fetchedAt": 1796770864356,
       "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=aud"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-08T08:01:13.786Z",
+  "builtAt": "2026-12-08T09:01:19.509Z",
   "name": "Tripwire",
   "rebalance": "daily, back to these weights",
   "note": "A basket is weights, not a promise. dayPct is the weighted mean of each leg's own last-day change; past4w.pct is the weighted mean of each leg's return over the last 28 calendar days of cached daily closes; level is an index that starts at 100 at the first hourly snapshot and compounds from recorded per-leg values. No backtest: the history here was written by our own builds, one point per hour.",
@@ -586,6 +586,7 @@
         101.3929,
         101.1884,
         101.1884,
+        101.1884,
         101.1884
       ],
       "alert": {
@@ -601,7 +602,7 @@
           "level": 101.1884,
           "threshold": 2.5,
           "windowH": 24,
-          "baseAt": "2026-12-07T08:01:09.662Z"
+          "baseAt": "2026-12-07T09:01:09.631Z"
         }
       },
       "past4w": {
@@ -1295,6 +1296,7 @@
         95.8916,
         95.9841,
         95.9765,
+        95.9402,
         95.9402
       ],
       "alert": {
@@ -1305,12 +1307,12 @@
           "name": "Global Core",
           "kind": "package-move",
           "fired": false,
-          "pct": -0.13,
-          "base": 96.0638,
+          "pct": -0.26,
+          "base": 96.1914,
           "level": 95.9402,
           "threshold": 3,
           "windowH": 24,
-          "baseAt": "2026-12-07T08:01:09.673Z"
+          "baseAt": "2026-12-07T09:01:09.639Z"
         }
       },
       "past4w": {
@@ -1454,10 +1456,10 @@
       "invalidates": "A liquidity event where crypto, high-beta equity and crude fall on the same day — the 60-point crypto leg and the 30-point equity leg collapse into one position at the worst possible moment.",
       "cadence": "Checked hourly. A ±6% basket move in 24h is written to the hash chain; because the legs are correlated, the alert fires early in a risk-off move rather than after it.",
       "weightsTotal": 100,
-      "dayPct": -3.29,
+      "dayPct": -3.53,
       "coveragePct": 100,
-      "level": 74.6493,
-      "sincePct": -25.35,
+      "level": 74.8807,
+      "sincePct": -25.12,
       "since": "2026-11-06T02:52:23.227Z",
       "series": [
         100,
@@ -2020,7 +2022,8 @@
         74.6572,
         74.7473,
         74.7636,
-        74.6493
+        74.6493,
+        74.8807
       ],
       "alert": {
         "move": 6,
@@ -2030,12 +2033,12 @@
           "name": "Momentum",
           "kind": "package-move",
           "fired": false,
-          "pct": -3.48,
-          "base": 77.3404,
-          "level": 74.6493,
+          "pct": -3.88,
+          "base": 77.8993,
+          "level": 74.8807,
           "threshold": 6,
           "windowH": 24,
-          "baseAt": "2026-12-07T08:01:09.682Z"
+          "baseAt": "2026-12-07T09:01:09.644Z"
         }
       },
       "past4w": {
@@ -2086,9 +2089,9 @@
           "label": "Bitcoin",
           "w": 30,
           "unit": "A$",
-          "value": 72353,
-          "changePct": -0.53,
-          "contribPp": -0.159,
+          "value": 72703,
+          "changePct": -1.08,
+          "contribPp": -0.324,
           "past4wPct": -15.89,
           "past4w": {
             "from": "2026-10-17",
@@ -2102,9 +2105,9 @@
           "label": "Ethereum",
           "w": 20,
           "unit": "A$",
-          "value": 2190.91,
-          "changePct": -3.2,
-          "contribPp": -0.64,
+          "value": 2201,
+          "changePct": -3.34,
+          "contribPp": -0.668,
           "past4wPct": -19.22,
           "past4w": {
             "from": "2026-10-17",
@@ -2134,9 +2137,9 @@
           "label": "Solana",
           "w": 10,
           "unit": "A$",
-          "value": 90.44,
-          "changePct": -3.49,
-          "contribPp": -0.349,
+          "value": 91.12,
+          "changePct": -3.94,
+          "contribPp": -0.394,
           "past4wPct": -25.18,
           "past4w": {
             "from": "2026-10-17",
@@ -2166,9 +2169,9 @@
           "label": "WTI crude",
           "w": 10,
           "unit": "USD/bbl",
-          "value": 81.94,
-          "changePct": 0.43,
-          "contribPp": 0.043,
+          "value": 81.92,
+          "changePct": 0.4,
+          "contribPp": 0.04,
           "past4wPct": -12.32,
           "past4w": {
             "from": "2026-10-16",

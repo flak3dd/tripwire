@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-09T13:01:24.208Z",
+  "builtAt": "2026-12-09T14:01:23.415Z",
   "name": "Tripwire",
   "url": "https://tripwire-alert.trade/",
   "chain": {
@@ -13,63 +13,63 @@
       "id": "btc-aud-floor",
       "label": "Bitcoin below A$100k",
       "kind": "price",
-      "value": 75315,
+      "value": 75256,
       "threshold": 100000,
       "op": "lt",
       "fired": true,
-      "distancePct": 32.78,
+      "distancePct": 32.88,
       "sourceStatus": 200,
       "cached": true,
-      "fetchedAt": 1796821264394,
+      "fetchedAt": 1796824864392,
       "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=aud",
       "trend": {
         "reads": 168,
-        "deltaPp": 21.93,
-        "closestPp": 10.85,
-        "from": "2026-12-02T14:01:04.586Z",
-        "to": "2026-12-09T13:01:04.395Z"
+        "deltaPp": 21.35,
+        "closestPp": 11.14,
+        "from": "2026-12-02T15:01:04.348Z",
+        "to": "2026-12-09T14:01:04.393Z"
       }
     },
     {
       "id": "eth-aud-floor",
       "label": "Ethereum below A$3k",
       "kind": "price",
-      "value": 2235.02,
+      "value": 2236.28,
       "threshold": 3000,
       "op": "lt",
       "fired": true,
-      "distancePct": 34.23,
+      "distancePct": 34.15,
       "sourceStatus": 200,
       "cached": true,
-      "fetchedAt": 1796821264639,
+      "fetchedAt": 1796824864959,
       "url": "https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=aud",
       "trend": {
         "reads": 168,
-        "deltaPp": 15.74,
-        "closestPp": 18.49,
-        "from": "2026-12-02T14:01:04.823Z",
-        "to": "2026-12-09T13:01:04.640Z"
+        "deltaPp": 14.85,
+        "closestPp": 18.86,
+        "from": "2026-12-02T15:01:04.370Z",
+        "to": "2026-12-09T14:01:04.960Z"
       }
     },
     {
       "id": "sol-aud-floor",
       "label": "Solana below A$120",
       "kind": "price",
-      "value": 93.8,
+      "value": 94.14,
       "threshold": 120,
       "op": "lt",
       "fired": true,
-      "distancePct": 27.93,
+      "distancePct": 27.47,
       "sourceStatus": 200,
       "cached": true,
-      "fetchedAt": 1796821264965,
+      "fetchedAt": 1796824865246,
       "url": "https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=aud",
       "trend": {
         "reads": 168,
-        "deltaPp": 18.09,
+        "deltaPp": 17.02,
         "closestPp": 9.69,
-        "from": "2026-12-02T14:01:05.073Z",
-        "to": "2026-12-09T13:01:04.965Z"
+        "from": "2026-12-02T15:01:05.044Z",
+        "to": "2026-12-09T14:01:05.246Z"
       }
     },
     {
@@ -83,35 +83,35 @@
       "distancePct": 9.45,
       "sourceStatus": 200,
       "cached": true,
-      "fetchedAt": 1796821265123,
+      "fetchedAt": 1796824865472,
       "url": "https://api.frankfurter.dev/v1/latest?from=AUD&to=USD",
       "trend": {
         "reads": 168,
-        "deltaPp": 1.17,
-        "closestPp": 8.28,
-        "from": "2026-12-02T14:01:18.338Z",
-        "to": "2026-12-09T13:01:05.123Z"
+        "deltaPp": 0.78,
+        "closestPp": 8.68,
+        "from": "2026-12-02T15:01:18.583Z",
+        "to": "2026-12-09T14:01:05.472Z"
       }
     },
     {
       "id": "gold-gt-4200",
       "label": "Gold above 4200 USD/oz",
       "kind": "price",
-      "value": 3801.8,
+      "value": 3805.8,
       "threshold": 4200,
       "op": "gt",
       "fired": false,
-      "distancePct": 10.47,
+      "distancePct": 10.36,
       "sourceStatus": 200,
       "cached": true,
-      "fetchedAt": 1796821265305,
+      "fetchedAt": 1796824865780,
       "url": "https://api.coinbase.com/v2/prices/XAU-USD/spot",
       "trend": {
         "reads": 168,
-        "deltaPp": -3.31,
+        "deltaPp": -3.49,
         "closestPp": 9.54,
-        "from": "2026-12-02T14:01:18.529Z",
-        "to": "2026-12-09T13:01:05.305Z"
+        "from": "2026-12-02T15:01:18.782Z",
+        "to": "2026-12-09T14:01:05.780Z"
       }
     },
     {
@@ -125,14 +125,14 @@
       "distancePct": 6.43,
       "sourceStatus": 200,
       "cached": true,
-      "fetchedAt": 1796821265486,
+      "fetchedAt": 1796824865960,
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EAXJO?range=1d&interval=1d",
       "trend": {
         "reads": 168,
         "deltaPp": 0.19,
         "closestPp": 6.24,
-        "from": "2026-12-02T14:01:18.697Z",
-        "to": "2026-12-09T13:01:05.486Z"
+        "from": "2026-12-02T15:01:18.949Z",
+        "to": "2026-12-09T14:01:05.970Z"
       }
     },
     {
@@ -146,38 +146,38 @@
       "distancePct": 7.38,
       "sourceStatus": 200,
       "cached": true,
-      "fetchedAt": 1796821265680,
+      "fetchedAt": 1796824866139,
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/CBA.AX?range=1d&interval=1d",
       "trend": {
         "reads": 168,
         "deltaPp": -0.11,
         "closestPp": 7.02,
-        "from": "2026-12-02T14:01:18.866Z",
-        "to": "2026-12-09T13:01:05.680Z"
+        "from": "2026-12-02T15:01:19.111Z",
+        "to": "2026-12-09T14:01:06.139Z"
       }
     },
     {
       "id": "btc-move-5",
       "label": "Bitcoin moves 5% in 24h",
       "kind": "move",
-      "value": 75315,
+      "value": 75256,
       "threshold": 5,
       "op": "move",
       "windowH": 24,
-      "pct": 4,
-      "base": 72418,
+      "pct": 3.85,
+      "base": 72467,
       "fired": false,
-      "distancePct": 4,
+      "distancePct": 3.85,
       "sourceStatus": 200,
       "cached": true,
-      "fetchedAt": 1796821264394,
+      "fetchedAt": 1796824864392,
       "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=aud",
       "trend": {
         "reads": 168,
         "deltaPp": 0,
         "closestPp": 99.99,
-        "from": "2026-12-02T14:01:18.869Z",
-        "to": "2026-12-09T13:01:05.695Z"
+        "from": "2026-12-02T15:01:19.114Z",
+        "to": "2026-12-09T14:01:06.155Z"
       }
     }
   ],
@@ -188,10 +188,10 @@
       "sector": "crypto",
       "label": "Bitcoin",
       "unit": "A$",
-      "value": 75321,
-      "changePct": 4.1,
+      "value": 75213,
+      "changePct": 3.83,
       "basis": "24h",
-      "at": "2026-12-09T13:01:11.889Z"
+      "at": "2026-12-09T14:01:12.778Z"
     },
     {
       "id": "eth",
@@ -199,10 +199,10 @@
       "sector": "crypto",
       "label": "Ethereum",
       "unit": "A$",
-      "value": 2235.02,
-      "changePct": 1.44,
+      "value": 2235.76,
+      "changePct": 1.58,
       "basis": "24h",
-      "at": "2026-12-09T13:01:11.889Z"
+      "at": "2026-12-09T14:01:12.778Z"
     },
     {
       "id": "sol",
@@ -210,10 +210,10 @@
       "sector": "crypto",
       "label": "Solana",
       "unit": "A$",
-      "value": 93.86,
-      "changePct": 2.99,
+      "value": 94.12,
+      "changePct": 3.42,
       "basis": "24h",
-      "at": "2026-12-09T13:01:11.889Z"
+      "at": "2026-12-09T14:01:12.778Z"
     },
     {
       "id": "xrp",
@@ -221,10 +221,10 @@
       "sector": "crypto",
       "label": "XRP",
       "unit": "A$",
-      "value": 1.23,
-      "changePct": 1.07,
+      "value": 1.22,
+      "changePct": 0.33,
       "basis": "24h",
-      "at": "2026-12-09T13:01:11.889Z"
+      "at": "2026-12-09T14:01:12.778Z"
     },
     {
       "id": "ada",
@@ -232,10 +232,10 @@
       "sector": "crypto",
       "label": "Cardano",
       "unit": "A$",
-      "value": 0.197791,
-      "changePct": -0.38,
+      "value": 0.196707,
+      "changePct": -0.8,
       "basis": "24h",
-      "at": "2026-12-09T13:01:11.889Z"
+      "at": "2026-12-09T14:01:12.778Z"
     },
     {
       "id": "doge",
@@ -243,10 +243,10 @@
       "sector": "crypto",
       "label": "Dogecoin",
       "unit": "A$",
-      "value": 0.075181,
-      "changePct": 0.78,
+      "value": 0.074785,
+      "changePct": 0.33,
       "basis": "24h",
-      "at": "2026-12-09T13:01:11.889Z"
+      "at": "2026-12-09T14:01:12.778Z"
     },
     {
       "id": "audusd",
@@ -257,7 +257,7 @@
       "value": 0.65781,
       "changePct": -0.21,
       "basis": "prior ECB day (2026-12-07)",
-      "at": "2026-12-09T13:01:17.961Z"
+      "at": "2026-12-09T14:01:17.143Z"
     },
     {
       "id": "audeur",
@@ -268,7 +268,7 @@
       "value": 0.6065,
       "changePct": -0.04,
       "basis": "prior ECB day (2026-12-07)",
-      "at": "2026-12-09T13:01:17.961Z"
+      "at": "2026-12-09T14:01:17.143Z"
     },
     {
       "id": "audgbp",
@@ -279,7 +279,7 @@
       "value": 0.50637,
       "changePct": -0.25,
       "basis": "prior ECB day (2026-12-07)",
-      "at": "2026-12-09T13:01:17.961Z"
+      "at": "2026-12-09T14:01:17.143Z"
     },
     {
       "id": "audjpy",
@@ -290,7 +290,7 @@
       "value": 105.68,
       "changePct": -0.08,
       "basis": "prior ECB day (2026-12-07)",
-      "at": "2026-12-09T13:01:17.961Z"
+      "at": "2026-12-09T14:01:17.143Z"
     },
     {
       "id": "usdjpy",
@@ -301,7 +301,7 @@
       "value": 160.66,
       "changePct": 0.14,
       "basis": "prior ECB day (2026-12-07)",
-      "at": "2026-12-09T13:01:21.670Z"
+      "at": "2026-12-09T14:01:21.724Z"
     },
     {
       "id": "eurusd",
@@ -312,7 +312,7 @@
       "value": 1.0846,
       "changePct": -0.17,
       "basis": "prior ECB day (2026-12-07)",
-      "at": "2026-12-09T13:01:24.207Z"
+      "at": "2026-12-09T14:01:23.414Z"
     },
     {
       "id": "gold",
@@ -320,10 +320,10 @@
       "sector": "commodities",
       "label": "Gold (front month)",
       "unit": "USD/oz",
-      "value": 3801.8,
-      "changePct": 0.12,
+      "value": 3805.8,
+      "changePct": 0.23,
       "basis": "prior close",
-      "at": "2026-12-09T13:01:08.351Z"
+      "at": "2026-12-09T14:01:08.812Z"
     },
     {
       "id": "silver",
@@ -331,10 +331,10 @@
       "sector": "commodities",
       "label": "Silver (front month)",
       "unit": "USD/oz",
-      "value": 45.505,
-      "changePct": 0.34,
+      "value": 45.855,
+      "changePct": 1.11,
       "basis": "prior close",
-      "at": "2026-12-09T13:01:10.803Z"
+      "at": "2026-12-09T14:01:11.492Z"
     },
     {
       "id": "platinum",
@@ -342,10 +342,10 @@
       "sector": "commodities",
       "label": "Platinum (front month)",
       "unit": "USD/oz",
-      "value": 1343.7,
-      "changePct": 1.11,
+      "value": 1349.6,
+      "changePct": 1.56,
       "basis": "prior close",
-      "at": "2026-12-09T13:01:10.985Z"
+      "at": "2026-12-09T14:01:11.711Z"
     },
     {
       "id": "asx200",
@@ -356,7 +356,7 @@
       "value": 9084.4,
       "changePct": -0.63,
       "basis": "prior close",
-      "at": "2026-12-09T13:01:08.533Z"
+      "at": "2026-12-09T14:01:08.997Z"
     },
     {
       "id": "sp500",
@@ -367,7 +367,7 @@
       "value": 7257.08,
       "changePct": 0.48,
       "basis": "prior close",
-      "at": "2026-12-09T13:01:08.663Z"
+      "at": "2026-12-09T14:01:09.133Z"
     },
     {
       "id": "nasdaq",
@@ -378,7 +378,7 @@
       "value": 24026.105,
       "changePct": 0.84,
       "basis": "prior close",
-      "at": "2026-12-09T13:01:08.794Z"
+      "at": "2026-12-09T14:01:09.266Z"
     },
     {
       "id": "dow",
@@ -389,7 +389,7 @@
       "value": 50738.8,
       "changePct": 0.63,
       "basis": "prior close",
-      "at": "2026-12-09T13:01:11.128Z"
+      "at": "2026-12-09T14:01:11.850Z"
     },
     {
       "id": "ftse",
@@ -397,10 +397,10 @@
       "sector": "index",
       "label": "FTSE 100",
       "unit": "pts",
-      "value": 10971.23,
-      "changePct": 0.18,
+      "value": 10978.57,
+      "changePct": 0.24,
       "basis": "prior close",
-      "at": "2026-12-09T13:01:11.270Z"
+      "at": "2026-12-09T14:01:11.972Z"
     },
     {
       "id": "nikkei",
@@ -411,7 +411,7 @@
       "value": 59354.99,
       "changePct": -1.1,
       "basis": "prior close",
-      "at": "2026-12-09T13:01:11.296Z"
+      "at": "2026-12-09T14:01:12.094Z"
     },
     {
       "id": "wti",
@@ -419,10 +419,10 @@
       "sector": "commodities",
       "label": "WTI crude",
       "unit": "USD/bbl",
-      "value": 82.47,
-      "changePct": 0.22,
+      "value": 82.85,
+      "changePct": 0.68,
       "basis": "prior close",
-      "at": "2026-12-09T13:01:08.924Z"
+      "at": "2026-12-09T14:01:09.390Z"
     },
     {
       "id": "brent",
@@ -430,10 +430,10 @@
       "sector": "commodities",
       "label": "Brent crude",
       "unit": "USD/bbl",
-      "value": 88.5,
-      "changePct": 0.18,
+      "value": 88.78,
+      "changePct": 0.5,
       "basis": "prior close",
-      "at": "2026-12-09T13:01:11.419Z"
+      "at": "2026-12-09T14:01:12.242Z"
     },
     {
       "id": "natgas",
@@ -441,10 +441,10 @@
       "sector": "commodities",
       "label": "Natural gas",
       "unit": "USD",
-      "value": 3.559,
-      "changePct": -1.33,
+      "value": 3.589,
+      "changePct": -0.5,
       "basis": "prior close",
-      "at": "2026-12-09T13:01:11.550Z"
+      "at": "2026-12-09T14:01:12.371Z"
     },
     {
       "id": "bhp",
@@ -455,7 +455,7 @@
       "value": 57.8,
       "changePct": -0.52,
       "basis": "prior close",
-      "at": "2026-12-09T13:01:09.087Z"
+      "at": "2026-12-09T14:01:09.606Z"
     },
     {
       "id": "cba",
@@ -466,7 +466,7 @@
       "value": 172.74,
       "changePct": -0.96,
       "basis": "prior close",
-      "at": "2026-12-09T13:01:09.250Z"
+      "at": "2026-12-09T14:01:09.810Z"
     },
     {
       "id": "wbc",
@@ -477,7 +477,7 @@
       "value": 36.97,
       "changePct": -0.48,
       "basis": "prior close",
-      "at": "2026-12-09T13:01:09.410Z"
+      "at": "2026-12-09T14:01:09.998Z"
     },
     {
       "id": "aapl",
@@ -488,7 +488,7 @@
       "value": 354.05,
       "changePct": 1.31,
       "basis": "prior close",
-      "at": "2026-12-09T13:01:09.579Z"
+      "at": "2026-12-09T14:01:10.145Z"
     },
     {
       "id": "msft",
@@ -499,7 +499,7 @@
       "value": 476.88,
       "changePct": 3.99,
       "basis": "prior close",
-      "at": "2026-12-09T13:01:09.760Z"
+      "at": "2026-12-09T14:01:10.312Z"
     },
     {
       "id": "nvda",
@@ -510,7 +510,7 @@
       "value": 129.86,
       "changePct": -0.77,
       "basis": "prior close",
-      "at": "2026-12-09T13:01:09.904Z"
+      "at": "2026-12-09T14:01:10.462Z"
     },
     {
       "id": "tsla",
@@ -521,7 +521,7 @@
       "value": 364.7,
       "changePct": -0.93,
       "basis": "prior close",
-      "at": "2026-12-09T13:01:10.036Z"
+      "at": "2026-12-09T14:01:10.596Z"
     }
   ],
   "packages": [
@@ -534,7 +534,7 @@
       "past4wPct": 5.48,
       "level": 100.5258,
       "sincePct": 0.53,
-      "reads": 590,
+      "reads": 591,
       "alert": {
         "package": "asx-steady",
         "name": "ASX Steady",
@@ -545,7 +545,7 @@
         "level": 100.5258,
         "threshold": 2.5,
         "windowH": 24,
-        "baseAt": "2026-12-08T13:01:09.832Z"
+        "baseAt": "2026-12-08T14:01:10.022Z"
       }
     },
     {
@@ -553,22 +553,22 @@
       "name": "Global Core",
       "price": "All tiers",
       "weightsTotal": 100,
-      "dayPct": 1.13,
+      "dayPct": 1.15,
       "past4wPct": -2.13,
-      "level": 97.0005,
-      "sincePct": -3,
-      "reads": 590,
+      "level": 97.0209,
+      "sincePct": -2.98,
+      "reads": 591,
       "alert": {
         "package": "global-core",
         "name": "Global Core",
         "kind": "package-move",
         "fired": false,
-        "pct": 1.16,
-        "base": 95.8914,
-        "level": 97.0005,
+        "pct": 1.19,
+        "base": 95.8808,
+        "level": 97.0209,
         "threshold": 3,
         "windowH": 24,
-        "baseAt": "2026-12-08T13:01:09.844Z"
+        "baseAt": "2026-12-08T14:01:10.032Z"
       }
     },
     {
@@ -576,22 +576,22 @@
       "name": "Momentum",
       "price": "All tiers",
       "weightsTotal": 100,
-      "dayPct": 1.59,
+      "dayPct": 1.63,
       "past4wPct": -16.15,
-      "level": 76.0175,
-      "sincePct": -23.98,
-      "reads": 590,
+      "level": 76.0459,
+      "sincePct": -23.95,
+      "reads": 591,
       "alert": {
         "package": "momentum",
         "name": "Momentum",
         "kind": "package-move",
         "fired": false,
-        "pct": 1.54,
-        "base": 74.863,
-        "level": 76.0175,
+        "pct": 1.6,
+        "base": 74.8519,
+        "level": 76.0459,
         "threshold": 6,
         "windowH": 24,
-        "baseAt": "2026-12-08T13:01:09.852Z"
+        "baseAt": "2026-12-08T14:01:10.037Z"
       }
     }
   ]
